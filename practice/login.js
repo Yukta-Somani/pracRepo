@@ -4,7 +4,7 @@
  * @param {string} password
  * @returns {Promise<{ success: boolean, token?: string, user?: object, message: string }>}
  */
-async function dummyLoginChanged(username, password) {
+async function dummyLoginChangedFool(username, password) {
   // Mock user database
   const MOCK_USER = {
     id: 1,
